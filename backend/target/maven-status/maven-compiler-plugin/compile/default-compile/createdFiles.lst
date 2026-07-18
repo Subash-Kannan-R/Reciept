@@ -1,0 +1,9 @@
+com\kfurban\dhanam\dto\ConsolidationResponse.class
+com\kfurban\dhanam\dto\ReportRow.class
+com\kfurban\dhanam\exception\GlobalExceptionHandler.class
+com\kfurban\dhanam\repository\ReportRepository.class
+com\kfurban\dhanam\controller\ConsolidationController.class
+com\kfurban\dhanam\DhanamApplication.class
+com\kfurban\dhanam\dto\ReportFigures.class
+com\kfurban\dhanam\service\ConsolidationService.class
+com\kfurban\dhanam\dto\ConsolidationRequest.class
